@@ -1,0 +1,8 @@
+name = "anonymous-comments-api"
+main = "worker/index.mjs"
+compatibility_date = "2025-06-01"
+
+[vars]
+GITHUB_OWNER = "heooos"
+GITHUB_REPO = "anonymous-comments"
+ALLOWED_ORIGIN = "https://heooos.github.io"
